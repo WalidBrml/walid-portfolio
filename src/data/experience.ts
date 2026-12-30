@@ -20,6 +20,35 @@ export const experienceHeading = {
 
 export const experiences: Experience[] = [
   {
+    title: 'ERP & BI Consultant',
+    company: 'HALFWARE',
+    industry: 'ERP & Business Intelligence',
+    dates: 'Nov 2026 – Present',
+    description: 'Implementing, configuring and customizing ERPNext solutions to meet business requirements.',
+    responsibilities: [
+      'Migrate, clean, import and validate data across CRM, Human Resources, Inventory and Fleet Management.',
+      'Design and optimize BI dashboards, custom reports and KPIs using SQL and data analytics tools.',
+      'Build approval workflows, validation rules and process automation, notably for procurement and sales.',
+      'Develop modules, DocTypes, print formats and document generation with the Frappe Framework.',
+      'Ensure quality through functional testing, test plans, process validation and documentation.',
+    ],
+    tools: ['ERPNext', 'Frappe Framework', 'SQL', 'Data Migration', 'KPIs'],
+    highlights: ['ERPNext'],
+  },
+  {
+    title: 'Part-time Lecturer',
+    company: 'École Supérieure de Commerce',
+    industry: 'Higher education',
+    dates: 'Oct 2026 – Present',
+    description: 'Leading practical sessions in Python programming and databases.',
+    responsibilities: [
+      'Teach data modeling, the relational model and SQL.',
+      'Prepare exercises and lab materials, support students and assess their work.',
+    ],
+    tools: ['Python', 'SQL', 'Data Modeling'],
+    highlights: ['Python programming', 'databases'],
+  },
+  {
     title: 'Data Science Intern',
     company: 'Directorate of Fisheries and Aquaculture of Algiers',
     industry: 'Public sector · Fisheries & Aquaculture',

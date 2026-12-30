@@ -3,11 +3,11 @@ const base = import.meta.env.BASE_URL // "/" locally, repo path on GitHub Pages
 
 export const site = {
   name: 'Walid Bouremel',
-  role: 'Data Analyst',
-  tagline: 'Data Analyst | Business Intelligence | Data Science',
-  availability: 'Open to Data Analyst opportunities',
+  role: 'ERP & BI Consultant · Data Analyst',
+  tagline: 'ERP & BI Consultant | Data Analyst',
+  availability: 'ERP & BI Consultant at HALFWARE',
   intro:
-    'I turn raw, complex business data into clear, actionable insights. I specialize in transforming data into meaningful business intelligence through Python, SQL, Power BI, Tableau and advanced analytics.',
+    'I turn raw, complex business data into clear, actionable insights. I implement ERPNext solutions and build meaningful business intelligence with Python, SQL, Power BI and Tableau.',
   introHighlights: [
     'clear, actionable insights',
     'meaningful business intelligence',
@@ -15,10 +15,11 @@ export const site = {
     'SQL',
     'Power BI',
     'Tableau',
-    'advanced analytics',
+    'ERPNext',
   ],
   // Hero skill pills: `color` is the small indicator dot.
   heroSkills: [
+    { name: 'ERPNext', color: '#FB923C' },
     { name: 'Power BI', color: '#F2C811' },
     { name: 'SQL', color: '#36DDF5' },
     { name: 'Python', color: '#5B8CFF' },
@@ -66,9 +67,9 @@ export const about = {
   paragraphs: [
     'I hold a Master’s degree in Computer Science, specializing in Data Analysis and Data Science, from the University of Algiers 1 (2024–2026), built on a Bachelor’s degree in Mathematics and Computer Science from the same university.',
     'My work centers on the full analytics workflow: extracting data, data cleaning, exploring it with Python and SQL, modeling it, and data visualization in Power BI dashboards that decision-makers can use. I also work with Tableau and advanced Excel, and I have applied Machine Learning forecasting methods such as SARIMA, LSTM and Random Forest.',
-    'My experience includes a Data Science internship at the Directorate of Fisheries and Aquaculture of Algiers and a Database Administration internship at Banque Extérieure d’Algérie. I enjoy turning business questions into measurable analysis that supports data-driven decisions, and I am looking for a Data Analyst, Business Intelligence or junior Data Science role.',
+    'I currently work as an ERP & BI Consultant at HALFWARE, implementing and customizing ERPNext, and I lead Python and database practical sessions part-time at École Supérieure de Commerce. Before that, I completed a Data Science internship at the Directorate of Fisheries and Aquaculture of Algiers and a Database Administration internship at Banque Extérieure d’Algérie. I enjoy turning business questions into measurable analysis that supports data-driven decisions.',
   ],
-  badges: ['Algeria', 'Data Analysis & Data Science', 'Open to full-time roles', 'Open to professional opportunities'],
+  badges: ['Algeria', 'Data Analysis & Data Science', 'ERP & BI Consultant', 'Part-time Lecturer'],
   highlights: [
     'Master’s degree',
     'Data Analysis and Data Science',
@@ -81,8 +82,10 @@ export const about = {
     'data cleaning',
     'data visualization',
     'data-driven decisions',
+    'ERPNext',
+    'ERP & BI Consultant',
   ],
-  floating: ['6 Certifications', '2 Internships'],
+  floating: ['7 Certifications', '2 Internships'],
   // Counts of verified portfolio projects per tool. Edit if you add projects.
   projectCounts: [
     { label: 'Power BI Projects', value: 4 },

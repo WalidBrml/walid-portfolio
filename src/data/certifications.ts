@@ -14,6 +14,11 @@ export const certificationsHeading = {
 
 export const certifications: Certification[] = [
   {
+    title: 'Career Essentials in Data Analysis by Microsoft and LinkedIn',
+    issuer: 'Microsoft / LinkedIn Learning',
+    date: 'Nov 2026',
+  },
+  {
     title: 'SAP Certified – Data Analyst – SAP Analytics Cloud',
     issuer: 'SAP',
     date: 'Nov 2026 – Nov 2027',

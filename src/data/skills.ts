@@ -1,5 +1,5 @@
 // Edit skill names, categories and percentages here.
-export interface Skill { name: string; level: number }
+export interface Skill { name: string; level?: number }
 export interface SkillCategory { title: string; skills: Skill[] }
 
 export const skillsHeading = {
@@ -11,6 +11,10 @@ export const skillsHeading = {
 }
 
 export const skillCategories: SkillCategory[] = [
+  {
+    title: 'ERP',
+    skills: ['ERPNext', 'Frappe Framework', 'DocTypes & print formats', 'Approval workflows', 'Functional testing'].map((name) => ({ name })),
+  },
   {
     title: 'Business Intelligence & Visualization',
     skills: [

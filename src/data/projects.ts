@@ -38,7 +38,7 @@ export const projects: Project[] = [
     highlights: [
       '468K+ sales lines and 4.5M+ inventory records across 15 simulated stores and 500 products over three years.',
       'SQL star-schema pipelines with 50 data-quality checks and 21 SQL integrity checks.',
-      'Daily demand forecasting with rolling backtesting, plus a six-page Power BI dashboard.',
+      'Daily demand forecasting with rolling backtesting, plus a six-page Streamlit app and a Power BI dashboard.',
     ],
     tools: ['Python', 'SQL', 'PostgreSQL', 'Machine Learning', 'Power BI'],
     filters: ['Power BI', 'SQL', 'Python'],
