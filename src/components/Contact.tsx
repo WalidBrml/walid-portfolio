@@ -28,8 +28,8 @@ export default function Contact() {
         />
         <p className="-mt-6 mb-10 max-w-3xl leading-relaxed text-ink-soft">
           <Highlight
-            text="Open to Data Analyst, Business Intelligence and Data Science opportunities. Feel free to contact me for professional opportunities, collaborations and interesting data projects."
-            terms={['Data Analyst', 'Business Intelligence', 'Data Science']}
+            text="Interested in ERP, Business Intelligence or Data Analyst work? Feel free to contact me about professional opportunities, collaborations and interesting data projects."
+            terms={['ERP', 'Business Intelligence', 'Data Analyst']}
           />
         </p>
         <div className="grid gap-4 sm:grid-cols-2">

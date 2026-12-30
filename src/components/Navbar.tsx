@@ -48,7 +48,7 @@ export default function Navbar() {
           <span aria-hidden="true" className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-blue to-brand-purple text-sm font-extrabold shadow-glow">WB</span>
           <span>
             <span className="block text-lg font-extrabold">{site.name}</span>
-            <span className="block text-[0.65rem] font-semibold tracking-[0.3em] text-brand-cyan">DATA ANALYST</span>
+            <span className="block text-[0.65rem] font-semibold tracking-[0.3em] text-brand-cyan">ERP &amp; BI · DATA</span>
           </span>
         </a>
 

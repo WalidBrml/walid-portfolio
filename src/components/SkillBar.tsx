@@ -2,6 +2,8 @@ import { motion } from 'framer-motion'
 import type { Skill } from '../data/skills'
 
 export default function SkillBar({ skill, index }: { skill: Skill; index: number }) {
+  if (skill.level === undefined) return <span className="chip mr-2">{skill.name}</span>
+
   return (
     <div>
       <div className="mb-1.5 flex items-center justify-between text-sm">
